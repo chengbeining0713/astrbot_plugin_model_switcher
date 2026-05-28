@@ -1,6 +1,14 @@
-name: helloworld # 插件唯一识别名，以 astrbot_plugin_ 前缀开头
-display_name: helloworld # 用于展示的名字，可以是方便人类阅读的名字（需要版本 >= v4.5.0，低版本不会报错，请放心填写）
-desc: AstrBot 插件示例。 # 插件简短描述
-version: v1.3.0 # 插件版本号。格式：v1.1.1 或者 v1.1
-author: Soulter # 作者
-repo: https://github.com/Soulter/helloworld # 插件的仓库地址
+# 插件名称，建议全小写，用下划线连接
+name: 'astrbot_plugin_model_switcher'
+# 在插件市场显示的漂亮名字
+display_name: '快捷模型切换'
+# 简短描述，用于插件市场卡片展示
+short_desc: '使用“切 PRO”等关键词快速切换AI模型。'
+# 对插件的详细功能描述
+desc: '一个允许用户通过发送“切 PRO”、“切 flash”等关键词，快速切换AstrBot当前使用的AI模型的插件。'
+# 作者名字
+author: '程'
+# 插件版本号
+version: '1.0.0'
+# 你的仓库地址
+repo: 'https://github.com/chengbeining0713/astrbot_plugin_model_switcher.git'
